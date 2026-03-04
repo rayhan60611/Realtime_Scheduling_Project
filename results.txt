@@ -1,0 +1,30 @@
+=== FIXED ROUND ROBIN ===
+Quantum = 2
+Avg Waiting Time: 29.70
+Avg Turnaround: 37.10
+Context Switches: 38
+CPU Idle Time: 0.00
+
+=== DYNAMIC ROUND ROBIN ===
+Avg Waiting Time: 24.00
+Avg Turnaround: 32.90
+Context Switches: 15
+CPU Idle Time: 0.00
+
+Dynamic Quantum Timeline:
+Time 0.00: Quantum = 2
+Time 2.00: Quantum = 4
+Time 6.00: Quantum = 5.0
+Time 11.00: Quantum = 7.0
+Time 18.00: Quantum = 8
+Time 26.00: Quantum = 8
+Time 34.00: Quantum = 6
+Time 40.00: Quantum = 3.0
+Time 43.00: Quantum = 6
+Time 49.00: Quantum = 6
+Time 55.00: Quantum = 1.0
+Time 56.00: Quantum = 4.0
+Time 60.00: Quantum = 6
+Time 66.00: Quantum = 2
+Time 68.00: Quantum = 3
+

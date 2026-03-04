@@ -1,0 +1,20 @@
+# Configuration for Round Robin Simulator
+algorithm = both
+fixed_quantum = 2
+
+# Process list (PID, Arrival, Burst)
+processes:
+P1 0 2
+P2 1 4
+P3 2 5
+P4 3 7
+P5 4 9
+P6 6 12
+P7 8 15
+P8 9 3
+P9 10 6
+P10 12 8
+
+
+
+output = results.txt
